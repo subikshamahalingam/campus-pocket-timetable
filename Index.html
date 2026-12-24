@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus Pocket</title>
+
+  <link rel="stylesheet" href="Style.css">
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#2563eb">
+</head>
+<body>
+
+  <header class="app-bar">
+    <h1>Campus Pocket</h1>
+  </header>
+
+  <main>
+
+    <section id="home-screen" class="screen">
+      <h1>Welcome to Campus Pocket!</h1>
+      <p>Your college day, organised in one place.</p>
+
+      <h2>Today's Classes</h2>
+      <p>Check your timetable and stay organised.</p>
+    </section>
+
+    <section id="timetable-screen" class="screen" hidden>
+      <h2>My Timetable</h2>
+      <ul id="class-list" class="class-list"></ul>
+    </section>
+
+    <p id="status" class="status"></p>
+
+  </main>
+
+  <nav class="tab-bar">
+    <a href="#home" class="tab" data-screen="home"
+       aria-current="page">Home</a>
+
+    <a href="#timetable" class="tab"
+       data-screen="timetable">Timetable</a>
+  </nav>
+
+  <script src="app.js"></script>
+
+</body>
+</html>
